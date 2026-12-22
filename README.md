@@ -87,10 +87,14 @@ Do step 5 first. If you install the app before that, it shows `No se pudo conect
 
 ## Step 7: Show the payment button
 
-In your store admin, go to **Settings → Checkout → Customize**.
+In your store admin, go to **Settings → Checkout** and click **Edit** in your configuration. Use only one tab of the editor.
 
-1. At the top, select the **Thank you** page. Click **Add block**, select **Basilic pay**, and save.
-2. Do the same on the **Order status** page.
+1. At the top left, click the **Apps** icon (the squares with a plus sign).
+2. Next to **Basilic pay**, click **⊕** and select **Thank you**.
+3. Click **⊕** again and select **Order status**.
+4. Click **Save** at the top right.
+
+The editor shows an example of the block. Your buyers see the real amount and the real button. You do not have to publish your store for this step.
 
 ## Step 8: Create the payment method
 
@@ -158,6 +162,6 @@ Con esta app tus clientes pagan los pedidos de tu tienda Shopify con Basilic. La
 
 6. **Pegá las credenciales en tu hub.** Están en **Apps → Basilic → Configuración → Credenciales**: el **ID de cliente** y el **Secreto del cliente**. Pegalos en la página de Shopify de tu hub y tocá **"Guardar y seguir"**. El secreto es una contraseña: no se lo mandes a nadie.
 7. **Instalá la app.** En la misma página, tocá **"Instalá la app en tu tienda"** y confirmá. Si la instalás antes de guardar las credenciales, vas a ver **"No se pudo conectar Basilic"**: completá los pasos 1 y 6 y volvé a abrir la app.
-8. **Mostrá el botón de pago.** En tu tienda: **Configuración → Pantalla de pago → Personalizar**. Agregá el bloque **"Basilic pay"** en las páginas **"Agradecimiento"** y **"Estado del pedido"**.
+8. **Mostrá el botón de pago.** En tu tienda, entrá en **Configuración → Pantalla de pago** y editá tu configuración, en una sola pestaña. Arriba a la izquierda, tocá el ícono de apps (los cuadraditos con un +). Al lado de **"Basilic pay"**, tocá **⊕** y elegí **"Agradecimiento"**; tocá **⊕** otra vez y elegí **"Estado del pedido"**. Después guardá. El editor muestra un ejemplo del bloque; tus compradores ven el monto y el botón reales.
 9. **Creá el medio de pago.** En tu tienda: **Configuración → Pagos → Métodos de pago manuales**. Usá exactamente el nombre que muestra tu tarjeta de Shopify en Basilic. Por defecto es **"Transferencia bancaria"**.
 10. **Probá.** Hacé un pedido con ese medio de pago, pagá con el botón **"Pagar ahora"** y revisá que el pedido quede como pagado.

@@ -16,5 +16,6 @@
     "stellar": "cripto",
     "bank_transfer": "transferencia bancaria",
     "argentine_bank": "transferencia bancaria"
-  }
+  },
+  "editorHint": "Vista previa. Tus compradores ven acá el monto y el botón de pago cuando eligen tu método de pago manual."
 }

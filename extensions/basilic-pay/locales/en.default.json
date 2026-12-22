@@ -16,5 +16,6 @@
     "stellar": "crypto",
     "bank_transfer": "bank transfer",
     "argentine_bank": "bank transfer"
-  }
+  },
+  "editorHint": "Preview. Your buyers see the amount and the payment button here when they select your manual payment method."
 }

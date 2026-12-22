@@ -20,6 +20,19 @@ async function call(path, init) {
   return { status: res.status, json };
 }
 
+/** The example that the merchant sees in the checkout editor. The editor has no real order to pay. */
+export function EditorPreview() {
+  return (
+    <s-box padding="base" border="base" borderRadius="base">
+      <s-stack direction="block" gap="base">
+        <s-heading>{t('title')}</s-heading>
+        <s-text>{t('editorHint')}</s-text>
+        <s-button variant="primary" disabled>{t('payNow')}</s-button>
+      </s-stack>
+    </s-box>
+  );
+}
+
 /**
  * `order` is { checkoutToken } or { orderId }, or null while unknown.
  * `returnUrl` is the page where the buyer comes back after the payment.
