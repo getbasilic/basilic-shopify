@@ -1,0 +1,25 @@
+# The configuration of the Basilic app. scripts/config.mjs copies it to
+# shopify.app.toml and keeps the client_id of your app. Do not edit shopify.app.toml.
+client_id = ""
+name = "Basilic"
+application_url = "https://getbasilic.com/api/shopify/install"
+# The install route runs in the admin frame and uses token exchange.
+embedded = true
+
+[access_scopes]
+scopes = "read_orders,write_orders"
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = [ "https://getbasilic.com/api/shopify/install" ]
+
+[webhooks]
+api_version = "2026-04"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/uninstalled" ]
+  uri = "https://getbasilic.com/api/shopify/webhooks"
+
+  [[webhooks.subscriptions]]
+  compliance_topics = [ "customers/data_request", "customers/redact", "shop/redact" ]
+  uri = "https://getbasilic.com/api/shopify/webhooks"

@@ -1,0 +1,20 @@
+{
+  "title": "Pagá tu pedido",
+  "loading": "Preparando tu pago…",
+  "waiting": "Monto a pagar: {{amount}} {{currency}}",
+  "hint": "Tu pedido ya está registrado. Hacé clic en el botón cuando estés listo para pagar. Se abre una pestaña nueva; al terminar, volvé a esta página.",
+  "payNow": "Pagar ahora",
+  "inProgress": "Estamos verificando tu pago ({{method}}). No cierres esta página.",
+  "paid": "Pago recibido. ¡Gracias!",
+  "received": "Recibimos tu pago. Lo estamos confirmando; no tenés que pagar de nuevo.",
+  "expired": "El tiempo para pagar terminó. Recargá la página para obtener un nuevo link de pago.",
+  "notAvailable": "El pago en línea no está disponible para este pedido. Contactá a la tienda.",
+  "retry": "No pudimos preparar tu pago. Probá de nuevo.",
+  "tryAgain": "Probar de nuevo",
+  "method": {
+    "crypto": "cripto",
+    "stellar": "cripto",
+    "bank_transfer": "transferencia bancaria",
+    "argentine_bank": "transferencia bancaria"
+  }
+}

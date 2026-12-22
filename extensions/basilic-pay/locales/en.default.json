@@ -1,0 +1,20 @@
+{
+  "title": "Pay your order",
+  "loading": "Getting your payment ready…",
+  "waiting": "Amount due: {{amount}} {{currency}}",
+  "hint": "Your order is registered. Click the button when you are ready to pay. A new tab opens; when you finish, come back to this page.",
+  "payNow": "Pay now",
+  "inProgress": "We are checking your payment ({{method}}). Keep this page open.",
+  "paid": "Payment received. Thank you!",
+  "received": "We received your payment. We are confirming it. You do not need to pay again.",
+  "expired": "The payment time ended. Reload this page to get a new payment link.",
+  "notAvailable": "Online payment is not available for this order. Contact the store.",
+  "retry": "We could not get your payment ready. Try again.",
+  "tryAgain": "Try again",
+  "method": {
+    "crypto": "crypto",
+    "stellar": "crypto",
+    "bank_transfer": "bank transfer",
+    "argentine_bank": "bank transfer"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "basilic-shopify",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "extensions/*"
+  ],
+  "scripts": {
+    "login": "node scripts/before-login.mjs && npx --yes @shopify/cli@latest auth logout && npx --yes @shopify/cli@latest auth login",
+    "create-app": "node scripts/config.mjs && npx --yes @shopify/cli@latest app config link && node scripts/config.mjs --require-app --next",
+    "deploy": "node scripts/config.mjs --require-app && npx --yes @shopify/cli@latest app deploy"
+  }
+}

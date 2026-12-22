@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.shopify/
+.env
+.env.*
+extensions/*/manifest.json
+shopify.app.toml
+shopify.app.*.toml

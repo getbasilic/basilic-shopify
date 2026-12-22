@@ -1,0 +1,19 @@
+api_version = "2026-04"
+
+[[extensions]]
+name = "Basilic pay"
+handle = "basilic-pay"
+uid = "1ab9c365-6505-bea0-1410-9c0d0957d62121a4b7e7"
+type = "ui_extension"
+
+[[extensions.targeting]]
+module = "./src/thank-you.jsx"
+target = "purchase.thank-you.block.render"
+
+[[extensions.targeting]]
+module = "./src/order-status.jsx"
+target = "customer-account.order-status.block.render"
+
+[extensions.capabilities]
+network_access = true
+api_access = false
