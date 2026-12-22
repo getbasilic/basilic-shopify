@@ -62,7 +62,7 @@ If you do not use git, click **Code**, download the ZIP file, and run `npm insta
 Go to [dev.shopify.com](https://dev.shopify.com) and open **Apps → Basilic → Settings**.
 
 1. **Network access:** click **Enable network access**. Shopify asks you to confirm with your passkey. Without this permission, Shopify does not release the payment button.
-2. **Protected customer data:** click **Manage**. In **Level 1: Customer data**, click **Select**, select **App functionality**, click **Apply reasons**, and click **Save**. Without this permission, Basilic cannot read the order.
+2. **Protected customer data:** click **Manage**. In **Level 1: Customer data**, click **Select**, select **App functionality**, click **Apply reasons**, and click **Save**. Shopify can ask for your passkey. Then open this page again and make sure that it shows `Reasons: App functionality`. If it does not, select it and save again. Without this permission, Basilic cannot read the order.
 3. Deploy the payment button. When the command asks to release a new version, answer Yes.
 
    ```bash
@@ -114,6 +114,7 @@ Use the exact name that the Shopify card shows in Basilic. The default name is *
 |---|---|
 | `This action requires you to log in with a secure method` | Run `npm run login`, log out in the browser when the command tells you, and use your passkey or two-step authentication. Then run the command again. |
 | `Network access must be requested and approved` | Enable network access (step 4) and run `npm run deploy` again. |
+| `Falta un permiso en Shopify` when you open the app | Do the protected customer data part of step 4. Then open the app again in your store. |
 | `No se pudo conectar Basilic` when you open the app | Basilic does not have your store or your credentials yet, or the credentials are incorrect. Do step 1 and step 5. Then open the app again in your store. You do not have to install it again. |
 | The Basilic block does not appear | Check the name of the payment method (step 8) and the block on the two pages (step 7). |
 | The block shows an error | Check network access (step 4). |
@@ -153,7 +154,7 @@ Con esta app tus clientes pagan los pedidos de tu tienda Shopify con Basilic. La
 
 4. **Dale dos permisos.** En [dev.shopify.com](https://dev.shopify.com), abrí **Apps → Basilic → Configuración**:
    - **Acceso a la red:** clic en **"Habilitar acceso a la red"** y confirmá con tu passkey. Si el botón "Verificar" no responde, probá con otro navegador.
-   - **Datos protegidos de clientes:** **"Gestionar"** → Nivel 1 → **"Seleccionar"** → **"Funcionalidad de la app"** → **"Aplicar motivos"** → **"Guardar"**.
+   - **Datos protegidos de clientes:** **"Gestionar"** → Nivel 1 → **"Seleccionar"** → **"Funcionalidad de la app"** → **"Aplicar motivos"** → **"Guardar"**. Shopify puede pedirte tu passkey. Después volvé a entrar y revisá que diga **"Funcionalidad de la app"**; si no, elegilo y guardá de nuevo. Sin este permiso, Basilic no puede leer el pedido.
 5. **Publicá el botón de pago.** Respondé que sí a publicar una versión nueva.
 
    ```bash
