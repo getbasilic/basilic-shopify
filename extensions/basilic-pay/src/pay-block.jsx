@@ -36,8 +36,9 @@ export function EditorPreview() {
 /**
  * `order` is { checkoutToken } or { orderId }, or null while unknown.
  * `returnUrl` is the page where the buyer comes back after the payment.
+ * `hideFirstLoad` shows nothing until the first answer, for a page that also opens for orders of other payment methods.
  */
-export function PayBlock({ order, returnUrl }) {
+export function PayBlock({ order, returnUrl, hideFirstLoad = false }) {
   const [link, setLink] = useState(null);
   const [linkStatus, setLinkStatus] = useState(null);
   const [error, setError] = useState(null);
@@ -101,6 +102,8 @@ export function PayBlock({ order, returnUrl }) {
 
   // Without a return URL the route refuses the call, so the block hides.
   if (!order || !returnUrl || error === 'hide') return null;
+  // After a click on "try again" the spinner shows, so the block does not disappear under the buyer.
+  if (hideFirstLoad && !link && !error && attempt === 0) return null;
   const status = linkStatus?.status ?? (link ? 'active' : null);
   const progress = linkStatus?.paymentInProgress;
   const due = linkStatus?.remainingAmount ?? link?.amount;
